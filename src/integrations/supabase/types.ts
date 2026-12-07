@@ -14,6 +14,40 @@ export type Database = {
   }
   public: {
     Tables: {
+      digistore_orders: {
+        Row: {
+          created_at: string
+          email: string
+          event: string
+          id: string
+          order_id: string
+          status: string
+          updated_at: string
+          user_id: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          created_at?: string
+          email: string
+          event: string
+          id?: string
+          order_id: string
+          status?: string
+          updated_at?: string
+          user_id?: string | null
+        }
+        Update: {
+          created_at?: string
+          email?: string
+          event?: string
+          id?: string
+          order_id?: string
+          status?: string
+          updated_at?: string
+          user_id?: string | null
+        }
+        Relationships: []
+      }
       profiles: {
         Row: {
           avatar_url: string | null
