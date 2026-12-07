@@ -23,6 +23,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           avatar_url?: string | null
           created_at?: string
@@ -43,13 +44,13 @@ export type Database = {
       }
       user_progress: {
         Row: {
-          badges: Json
-          completed_sections: Json
+          badges: NonNullable<Json>
+          completed_sections: NonNullable<Json>
           created_at: string
           current_day: number
           font_size: string
           id: string
-          journal_entries: Json
+          journal_entries: NonNullable<Json>
           language: string
           last_activity_date: string | null
           longest_streak: number
@@ -58,14 +59,15 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
-          badges?: Json
-          completed_sections?: Json
+          badges?: NonNullable<Json>
+          completed_sections?: NonNullable<Json>
           created_at?: string
           current_day?: number
           font_size?: string
           id?: string
-          journal_entries?: Json
+          journal_entries?: NonNullable<Json>
           language?: string
           last_activity_date?: string | null
           longest_streak?: number
@@ -75,13 +77,13 @@ export type Database = {
           user_id: string
         }
         Update: {
-          badges?: Json
-          completed_sections?: Json
+          badges?: NonNullable<Json>
+          completed_sections?: NonNullable<Json>
           created_at?: string
           current_day?: number
           font_size?: string
           id?: string
-          journal_entries?: Json
+          journal_entries?: NonNullable<Json>
           language?: string
           last_activity_date?: string | null
           longest_streak?: number
